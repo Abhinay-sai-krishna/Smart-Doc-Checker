@@ -1,0 +1,5 @@
+{
+  "name": "Smart Doc Checker",
+  "description": "An AI-powered agent that scans multiple documents, flags contradictions and overlaps, suggests clarifications, and generates a clear report of all issues.",
+  "requestFramePermissions": []
+}
